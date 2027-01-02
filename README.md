@@ -152,5 +152,5 @@
 <br />
 <img src="https://count.getloli.com/get/@:777nx?theme=moebooru" alt="visitors" />
 <br /><br />
-<sub>「 Future is now 🍭🍭🍭 」— 最后更新于 2027-01-01</sub>
+<sub>「 Future is now 🍭🍭🍭 」— 最后更新于 2027-01-02</sub>
 </div>
